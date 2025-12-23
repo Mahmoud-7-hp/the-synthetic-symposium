@@ -1,0 +1,49 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+# Keep notebooks in notebooks/ tracked
+!notebooks/*.ipynb
+
+# Data & Models (large files)
+data/raw/
+data/datasets/*.jsonl
+data/datasets/*.backup
+data/embeddings/
+adapters/*/
+!adapters/.gitkeep
+outputs/
+kaggle-dataset/
+
+# Training outputs
+checkpoints/
+runs/
+wandb/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
